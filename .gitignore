@@ -1,0 +1,68 @@
+# Build output
+/target/
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+dependency-reduced-pom.xml
+release.properties
+buildNumber.properties
+
+# Generated sources
+/generated-sources/
+/generated-test-sources/
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# IDEs and editors
+/.idea/
+*.iml
+/.vscode/
+.project
+.classpath
+.settings/
+
+# IntelliJ specific
+/.idea/*
+!.idea/inspectionProfiles
+
+# Logs
+*.log
+logs/
+nounp.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*~
+*.tmp
+*.swp
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Test reports
+/target/surefire-reports/
+/target/failsafe-reports/
+
+# Coverage
+coverage/
+*.exec
+
+# Node (if any subprojects)
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Misc
+.cache/
+.idea_modules/
