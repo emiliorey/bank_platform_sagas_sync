@@ -26,7 +26,7 @@ Multi-module Maven project that implements a **microservices architecture** for 
 │  │  RegisterClient     │──────────────────────┐         │
 │  │  SagaOrchestrator   │                      │         │
 │  └──────────┬──────────┘                      │         │
-│             │ Feign HTTP                       │ Feign  │
+│             │ Feign HTTP                      │ Feign   │
 │             │                                 │ HTTP    │
 │  ┌──────────▼──────────┐           ┌──────────▼──────┐  │
 │  │      bank_api       │  :8080    │ account_service │  │
